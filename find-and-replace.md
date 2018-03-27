@@ -1,6 +1,5 @@
-(Get-Content test.txt) | ForEach-Object { $_ -replace "foo", "bar" } | Set-Content test2.tx
- (Get-Content test.txt) | ForEach-Object { $_ -replace "foo", "bar" } | Set-Content test.txt 
-powershell -Command "(gc myFile.txt) -replace 'foo', 'bar' | sc myFile.txt
+`(Get-Content test.txt) | ForEach-Object { $_ -replace "foo", "bar" } | Set-Content test2.txt`
+`powershell -Command "(gc myFile.txt) -replace 'foo', 'bar' | sc myFile.txt`
 
 
 
