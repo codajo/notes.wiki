@@ -2,6 +2,7 @@
 `powershell -Command "(gc myFile.txt) -replace 'foo', 'bar' | sc myFile.txt`
 
 
+From https://stackoverflow.com/questions/60034/how-can-you-find-and-replace-text-in-a-file-using-the-windows-command-line-envir?noredirect=1&lq=1 :
 
 Beware, this command may also transcode the file to Unicode encoding. You can manually specify the encoding by adding -encoding ASCII or UTF8 or whatever is needed. Also beware, if you target UTF8, it may introduce a Byte Order Mark at the beginning of the file that did not appear in the original. – Wyck Mar 28 '14 at 17:23
 41
